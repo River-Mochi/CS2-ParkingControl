@@ -49,7 +49,7 @@ Optional Status rows show parking usage with more detail than the game's info vi
 
 ## Support and Feedback
 * Easiest way to support: click the LIKE 👍 button (top right). No donations requested.
-* Feedback and PRs are welcome through the GitHub and Discord links on the right.
+* Feedback and code PRs are welcome through the [GitHub](https://github.com/River-Mochi/CS2-ParkingControl) | [Discord](https://discord.gg/gwXgvtyhjc) icon links on the right.
 
 **Planned:** centralized parking-fee controls.
 
@@ -86,9 +86,9 @@ tags: Disable road parking, clear road side, no cars park parked
 <!--Link to the forum post where the mod can be discussed-->
 <ForumLink Value="https://forum.paradoxplaza.com/forum/threads/parking-control.1938802/" />
 <!--Version of the mod-->
-<ModVersion Value="0.7.2" />
+<ModVersion Value="0.7.3" />
 <!--Recommended version of the base game to use the mod-->
-<GameVersion Value="1.6.*" />
+<GameVersion Value="1.7.*" />
 <!--Dependency for the mod, can be set multiple times-->
 <Dependency Id="" />
 <!--Required DLC, can be set multiple times. Supported values are "Landmark Buildings", "San Fransisco Set", "Beach Properties", "Urban Promenades", "Modern Architecture"-->
@@ -96,10 +96,7 @@ tags: Disable road parking, clear road side, no cars park parked
 <!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
 <ChangeLog Value="" />
 <ChangeLog>
-- Fixed in-game Paradox Mods issue when clicking the mod Thumbnail (it can not handle two bold words with a dash between them).
-- Important recent updates from 0.7.0:
-- Added optional 4 Lane and 6 Lane road parking ban option - for whole city.
-- Whole City ban choice and 4/6-lane bans: Excludes roads with painted angled or perpendicular parking spaces.
+- Update for game version 1.7.0
 </ChangeLog>
 <!--External link, can be set multiple times. supported types are "discord", "github", "youtube", "twitch", "paypal", "patreon", "buymeacoffee", "kofi", "crowdin", "gitlab", "gofundme"-->
 <ExternalLink Type="discord" Url="https://discord.gg/gwXgvtyhjc" />
