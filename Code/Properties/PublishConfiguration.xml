@@ -79,7 +79,6 @@ tags: Disable road parking, clear road side, no cars park parked
 <Screenshot Value="Properties/10-image-Options01.jpg" />
 <Screenshot Value="Properties/15-image-DistrictParking.jpg" />
 <Screenshot Value="Properties/20-image-Before-After.jpg" />
-<Screenshot Value="Properties/25-image-4LaneBan.jpg" />
 <Screenshot Value="Properties/30-image-DistrictBeforeAfter.jpg" />
 <!--Tag, can be set multiple times-->
 <Tag Value="Code Mod" />
