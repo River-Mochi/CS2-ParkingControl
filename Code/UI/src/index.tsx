@@ -4,7 +4,7 @@
 import type { ModRegistrar } from "cs2/modding";
 
 // Ensure custom icons are emitted to coui://ui-mods/images/.
-import "../images/PC-DistrictParkingBan-Car.svg";
+import "../images/PC-DistrictParkingBan-Meter.svg";
 import "../images/ForbidParking.svg";
 
 const register: ModRegistrar = () => {
