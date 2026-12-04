@@ -97,6 +97,7 @@ tags: Disable road parking, clear road side, no cars park parked
 <ChangeLog Value="" />
 <ChangeLog>
 - Update for game version 1.7.0
+- Minor internal refactor.
 </ChangeLog>
 <!--External link, can be set multiple times. supported types are "discord", "github", "youtube", "twitch", "paypal", "patreon", "buymeacoffee", "kofi", "crowdin", "gitlab", "gofundme"-->
 <ExternalLink Type="discord" Url="https://discord.gg/gwXgvtyhjc" />
