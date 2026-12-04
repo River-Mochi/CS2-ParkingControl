@@ -104,7 +104,7 @@ namespace ParkingControl
 
                 // In-city Roads Services tool.
                 { $"Assets.NAME[{ManualNoParkingToolSystem.kToolId}]", "Proibido estacionar" },
-                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "Ativa ou desativa o estacionamento em um lado da via. Para vários lados, arraste sobre eles antes de soltar o botão esquerdo do mouse." },
+                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "Adicione ou remova proibições manuais de estacionar na via.\n\nO clique direito remove só a proibição manual. As proibições do distrito e da cidade inteira continuam valendo.\n\nArraste por vários lados das vias para alterá-los." },
 
                 // In-city district policy.
                 { $"Policy.TITLE[{ParkingPolicySystem.kPrefabName}]", "Proibição de estacionamento à beira da via" },

@@ -106,7 +106,7 @@ namespace ParkingControl
 
                 // In-city Roads Services tool.
                 { $"Assets.NAME[{ManualNoParkingToolSystem.kToolId}]", "Parkverbot" },
-                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "Schaltet das Parken am Straßenrand auf einer Straßenseite um. Für mehrere Seiten darüber ziehen, bevor die linke Maustaste losgelassen wird." },
+                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "Manuelle Parkverbote am Straßenrand setzen oder entfernen.\n\nRechtsklick entfernt nur das manuelle Parkverbot. Bezirks- und stadtweite Parkverbote bleiben bestehen.\n\nÜber mehrere Straßenseiten ziehen, um sie zu bearbeiten." },
 
                 // In-city district policy.
                 { $"Policy.TITLE[{ParkingPolicySystem.kPrefabName}]", "Parkverbot am Straßenrand" },

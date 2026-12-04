@@ -104,7 +104,7 @@ namespace ParkingControl
 
                 // In-city Roads Services tool.
                 { $"Assets.NAME[{ManualNoParkingToolSystem.kToolId}]", "ห้ามจอดรถ" },
-                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "เปิดหรือปิดการจอดริมถนนด้านหนึ่ง หากต้องการหลายด้าน ให้ลากผ่านก่อนปล่อยปุ่มเมาส์ซ้าย" },
+                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "เพิ่มหรือลบการห้ามจอดริมถนนแบบกำหนดเอง\n\nคลิกขวาเพื่อลบเฉพาะการห้ามจอดแบบกำหนดเอง การห้ามจอดระดับเขตและทั้งเมืองยังมีผล\n\nลากผ่านถนนหลายด้านเพื่อแก้ไขพร้อมกัน" },
 
                 // In-city district policy.
                 { $"Policy.TITLE[{ParkingPolicySystem.kPrefabName}]", "ห้ามจอดรถริมถนน" },

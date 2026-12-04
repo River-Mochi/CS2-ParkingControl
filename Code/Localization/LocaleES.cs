@@ -106,7 +106,7 @@ namespace ParkingControl
 
                 // In-city Roads Services tool.
                 { $"Assets.NAME[{ManualNoParkingToolSystem.kToolId}]", "Prohibido aparcar" },
-                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "Activa o desactiva el aparcamiento en un lado de la carretera. Para varios lados, arrastra sobre ellos antes de soltar el botón izquierdo del ratón." },
+                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "Añade o quita prohibiciones manuales de aparcar en la calle.\n\nEl clic derecho solo quita la prohibición manual. Siguen vigentes las prohibiciones del distrito y de toda la ciudad.\n\nArrastra sobre varios lados de la calle para modificarlos." },
 
                 // In-city district policy.
                 { $"Policy.TITLE[{ParkingPolicySystem.kPrefabName}]", "Prohibido aparcar en la calle" },

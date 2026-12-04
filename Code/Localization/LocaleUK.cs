@@ -104,7 +104,7 @@ namespace ParkingControl
 
                 // In-city Roads Services tool.
                 { $"Assets.NAME[{ManualNoParkingToolSystem.kToolId}]", "Стоянку заборонено" },
-                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "Вмикає або вимикає паркування з одного боку дороги. Для кількох сторін проведіть по них до відпускання лівої кнопки миші." },
+                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "Додавайте або знімайте ручні заборони паркування вздовж дороги.\n\nПрава кнопка миші знімає лише ручну заборону. Заборони в районі та в усьому місті залишаються чинними.\n\nПроведіть по кількох боках доріг, щоб змінити їх." },
 
                 // In-city district policy.
                 { $"Policy.TITLE[{ParkingPolicySystem.kPrefabName}]", "Заборона вуличного паркування" },

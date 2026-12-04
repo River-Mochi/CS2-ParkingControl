@@ -108,7 +108,7 @@ namespace ParkingControl
 
                 // In-city Roads Services tool.
                 { $"Assets.NAME[{ManualNoParkingToolSystem.kToolId}]", "No Parking" },
-                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "Toggle roadside parking on one side of a road. For multiple sides, drag over them before releasing the Left Mouse button." },
+                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "Add or remove manual roadside parking bans.\n\nRight-click removes only the manual ban. District and citywide bans still apply.\n\nDrag over multiple road sides to edit them." },
 
                 // In-city district policy.
                 { $"Policy.TITLE[{ParkingPolicySystem.kPrefabName}]", "Roadside Parking Ban" },

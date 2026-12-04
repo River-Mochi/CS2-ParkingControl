@@ -33,7 +33,7 @@ Dropdown list in Options menu.
 Use the **No Parking** button next to the Crosswalks button.
 
 * 🖱️ **Left-click** a road to add No Parking.
-* 🖱️ **Right-click** to remove it.
+* 🖱️ **Right-click** to remove only the manual ban. District and citywide bans still apply.
 
 Parking lots and building parking stay working normally.
 

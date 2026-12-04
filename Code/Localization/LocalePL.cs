@@ -106,7 +106,7 @@ namespace ParkingControl
 
                 // In-city Roads Services tool.
                 { $"Assets.NAME[{ManualNoParkingToolSystem.kToolId}]", "Zakaz parkowania" },
-                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "Włącza lub wyłącza parkowanie po jednej stronie drogi. Aby zmienić kilka stron, przeciągnij po nich przed puszczeniem lewego przycisku myszy." },
+                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "Dodawaj lub usuwaj ręczne zakazy parkowania przy drodze.\n\nKliknięcie prawym przyciskiem usuwa tylko ręczny zakaz. Zakazy dzielnicowe i ogólnomiejskie nadal obowiązują.\n\nPrzeciągnij po kilku stronach dróg, aby je zmienić." },
 
                 // In-city district policy.
                 { $"Policy.TITLE[{ParkingPolicySystem.kPrefabName}]", "Zakaz parkowania przy drodze" },

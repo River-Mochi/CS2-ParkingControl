@@ -104,7 +104,7 @@ namespace ParkingControl
 
                 // In-city Roads Services tool.
                 { $"Assets.NAME[{ManualNoParkingToolSystem.kToolId}]", "Cấm đỗ xe" },
-                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "Bật hoặc tắt đỗ xe ở một bên đường. Với nhiều bên, kéo qua chúng trước khi thả nút chuột trái." },
+                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "Thêm hoặc gỡ lệnh cấm đỗ xe ven đường thủ công.\n\nNhấp chuột phải chỉ gỡ lệnh cấm thủ công. Lệnh cấm của quận và toàn thành phố vẫn có hiệu lực.\n\nKéo qua nhiều bên đường để thay đổi cùng lúc." },
 
                 // In-city district policy.
                 { $"Policy.TITLE[{ParkingPolicySystem.kPrefabName}]", "Cấm đỗ xe ven đường" },

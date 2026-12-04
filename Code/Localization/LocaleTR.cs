@@ -104,7 +104,7 @@ namespace ParkingControl
 
                 // In-city Roads Services tool.
                 { $"Assets.NAME[{ManualNoParkingToolSystem.kToolId}]", "Park Yasak" },
-                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "Yolun bir tarafındaki yol kenarı parkını açıp kapatır. Birden fazla taraf için sol fare düğmesini bırakmadan önce üzerlerinden sürükleyin." },
+                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "Yol kenarı park yasaklarını elle ekleyin veya kaldırın.\n\nSağ tıklama yalnızca elle konan yasağı kaldırır. Bölge ve şehir geneli yasakları geçerliliğini korur.\n\nBirden fazla yol tarafını değiştirmek için üzerlerinden sürükleyin." },
 
                 // In-city district policy.
                 { $"Policy.TITLE[{ParkingPolicySystem.kPrefabName}]", "Yol Kenarı Park Yasağı" },

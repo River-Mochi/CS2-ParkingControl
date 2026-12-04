@@ -104,7 +104,7 @@ namespace ParkingControl
 
                 // In-city Roads Services tool.
                 { $"Assets.NAME[{ManualNoParkingToolSystem.kToolId}]", "禁止停車" },
-                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "切換道路一側的路邊停車。要處理多個路側，請按住滑鼠左鍵拖過後再放開。" },
+                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "手動新增或取消路邊停車禁令。\n\n滑鼠右鍵僅取消手動禁令，地區和全市停車禁令仍然有效。\n\n拖曳滑鼠可同時修改多個路側。" },
 
                 // In-city district policy.
                 { $"Policy.TITLE[{ParkingPolicySystem.kPrefabName}]", "路邊停車禁令" },

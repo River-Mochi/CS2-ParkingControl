@@ -106,7 +106,7 @@ namespace ParkingControl
 
                 // In-city Roads Services tool.
                 { $"Assets.NAME[{ManualNoParkingToolSystem.kToolId}]", "주차 금지" },
-                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "도로 한쪽의 도로변 주차를 켜거나 끕니다. 여러 쪽은 왼쪽 마우스 버튼을 놓기 전에 그 위로 드래그하세요." },
+                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "도로변 주차 금지를 수동으로 설정하거나 해제합니다.\n\n우클릭은 수동 금지만 해제합니다. 구역 및 도시 전체의 주차 금지는 계속 적용됩니다.\n\n여러 도로 측면을 한 번에 변경하려면 드래그하세요." },
 
                 // In-city district policy.
                 { $"Policy.TITLE[{ParkingPolicySystem.kPrefabName}]", "도로변 주차 금지" },

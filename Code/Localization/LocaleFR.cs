@@ -106,7 +106,7 @@ namespace ParkingControl
 
                 // In-city Roads Services tool.
                 { $"Assets.NAME[{ManualNoParkingToolSystem.kToolId}]", "Interdiction de stationner" },
-                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "Active ou désactive le stationnement d’un côté de la route. Pour plusieurs côtés, faites glisser dessus avant de relâcher le bouton gauche de la souris." },
+                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "Ajoutez ou retirez des interdictions manuelles de stationner en bord de route.\n\nLe clic droit retire uniquement l’interdiction manuelle. Les interdictions du quartier et de la ville restent actives.\n\nGlissez sur plusieurs côtés de route pour les modifier." },
 
                 // In-city district policy.
                 { $"Policy.TITLE[{ParkingPolicySystem.kPrefabName}]", "Interdiction de stationner en bord de route" },

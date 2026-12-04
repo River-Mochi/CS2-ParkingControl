@@ -106,7 +106,7 @@ namespace ParkingControl
 
                 // In-city Roads Services tool.
                 { $"Assets.NAME[{ManualNoParkingToolSystem.kToolId}]", "駐車禁止" },
-                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "道路の片側の路上駐車を切り替えます。複数の側を変更するには、左マウスボタンを離す前にその上をドラッグします。" },
+                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "路上駐車の手動禁止を追加・解除します。\n\n右クリックで解除するのは手動禁止のみです。地区や市全体の禁止は引き続き適用されます。\n\n複数の道路側をまとめて変更するにはドラッグします。" },
 
                 // In-city district policy.
                 { $"Policy.TITLE[{ParkingPolicySystem.kPrefabName}]", "路上駐車禁止" },

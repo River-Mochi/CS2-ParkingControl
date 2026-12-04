@@ -106,7 +106,7 @@ namespace ParkingControl
 
                 // In-city Roads Services tool.
                 { $"Assets.NAME[{ManualNoParkingToolSystem.kToolId}]", "Divieto di sosta" },
-                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "Attiva o disattiva il parcheggio su un lato della strada. Per più lati, trascina su di essi prima di rilasciare il pulsante sinistro del mouse." },
+                { $"Assets.DESCRIPTION[{ManualNoParkingToolSystem.kToolId}]", "Aggiungi o rimuovi divieti manuali di parcheggio a bordo strada.\n\nIl clic destro rimuove solo il divieto manuale. I divieti del distretto e dell’intera città restano attivi.\n\nTrascina su più lati della strada per modificarli." },
 
                 // In-city district policy.
                 { $"Policy.TITLE[{ParkingPolicySystem.kPrefabName}]", "Divieto di parcheggio a bordo strada" },
